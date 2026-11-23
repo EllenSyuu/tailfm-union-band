@@ -1,4 +1,4 @@
-# tailfm-union-band
+# Selection-valid tail-index inference: code and outputs
 
 Code and stored outputs for the preprint
 
@@ -84,6 +84,30 @@ were seen; the paper states this, and all pre-registered results are reported un
 
 The only real data set is the Danish fire insurance losses from the R package `evir`
 (GPL ≥ 2). `scripts/apply_danish.py` downloads it at run time; it is not stored here.
+
+## Citation
+
+```bibtex
+@misc{zhou2026selection,
+  author = {Zhou, Ziyi},
+  title  = {Selection-valid inference for the tail index under second-order bias
+            without estimating the second-order parameter},
+  year   = {2026},
+  note   = {Preprint}
+}
+
+@software{zhou2026tailfmunionband,
+  author    = {Zhou, Ziyi},
+  title     = {tailfm-union-band: reproducibility code for selection-valid tail-index inference},
+  version   = {1.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24022373},
+  url       = {https://doi.org/10.5281/zenodo.24022373}
+}
+```
+
+Machine-readable metadata is in `CITATION.cff`.
 
 ## License
 
