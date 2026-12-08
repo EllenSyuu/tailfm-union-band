@@ -15,4 +15,10 @@ preferred-citation:
     - family-names: Zhou
       given-names: Ziyi
   year: 2026
-  notes: "Preprint"
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2612.08077"
+  identifiers:
+    - type: url
+      value: "https://arxiv.org/abs/2612.08077"
+      description: "arXiv:2612.08077"
+  notes: "arXiv:2612.08077"

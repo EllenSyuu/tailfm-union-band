@@ -3,7 +3,8 @@
 Code and stored outputs for the preprint
 
 > Ziyi Zhou. *Selection-valid inference for the tail index under second-order bias without
-> estimating the second-order parameter.* Preprint, 2026.
+> estimating the second-order parameter.* arXiv:2612.08077, 2026.
+> <https://arxiv.org/abs/2612.08077>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24022373.svg)](https://doi.org/10.5281/zenodo.24022373)
 
